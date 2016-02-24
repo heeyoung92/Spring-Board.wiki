@@ -1,15 +1,13 @@
 ### 개발환경
-eclipse Mars
-tomcat 8.0.30
-jdk 8.0
-maven 3.3.9
+* eclipse Mars
+* tomcat 8.0.30
+* jdk 8.0
+* maven 3.3.9
 
-STS(Spring Tool Suite)
-JSDT jQuery
+* STS(Spring Tool Suite)
+* JSDT jQuery
 
-MySQL
+* MySQL
 
 ### 참고
 http://addio3305.tistory.com/32
-
-+ 응용
